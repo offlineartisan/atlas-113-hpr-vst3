@@ -1,10 +1,16 @@
 # atlas-113-hpr-vst3
 
-Harmonic-Percussive-Residual (HPR) real-time source separation wrapped as a VST3
+**Three residues** · Separate harmonic, percussive and residual energy.
+
+![Atlas 113 Three residues CLAP editor with Harmonic, Percussive, Residue and Contrast controls](docs/screenshot.png)
+
+[More in Spectrum and repair](https://github.com/offlineartisan/gedk-atlas#spectrum-and-repair) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [turuluu/HPR_VST3](https://github.com/turuluu/HPR_VST3) (MIT) as a real-time stereo CLAP plugin (Sampler / MIDI / Utility) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Harmonic-Percussive-Residual (HPR) real-time source separation wrapped as a VST3
 
 ## Download (Linux & macOS CLAP)
 
